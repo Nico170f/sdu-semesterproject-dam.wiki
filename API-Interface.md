@@ -1,10 +1,34 @@
-# Methods
+## Methods
 
-* void AddImage(string productId, list<string> tags)
+### POST /assets
+**Description**
+Uploading an asset
 
-* GetImage(string productId)
+### GET /assets{id}
+**Parameters**
+String id
 
-* GetImages(string tag)  
+**Description**
+Getting an asset from a unique product ID
 
-* DeleteImage(string productId)
+### GET /assets{tag}
+**Parameters**
+String tag
+
+**Description**
+Getting a single or multiple assets from a product tag
+
+### PUT /assets{id}
+**Parameters**
+String id
+
+**Description**
+Updating an asset from a unique product ID.
+
+### DELETE /assets{id}
+**Parameters**
+String id
+
+**Description**
+Deleting a single asset from a unique product ID.
 
