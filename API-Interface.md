@@ -1,4 +1,4 @@
-# API Interface
+# Methods
 
 * void AddImage(string productId, list<string> tags)
 
