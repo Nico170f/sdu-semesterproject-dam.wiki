@@ -1,4 +1,38 @@
+# Digital Asset Management (DAM) API Documentation
+
+## Overview 
+This API provides endpoints for managing digital assets, allowing users to upload, retrieve, update, and delete assets. The system integrates with the webshop and supports authentication, metadata handling, and asset categorization.
+
+
+# Base URL
+*This depends on where the backend is hosted, edit it accordingly.*
+```bash
+http://localhost:XXXX/api/v1
+```
+
+# Authentication
+The API uses JWT authentication. Include the token in the Authorization header:
+```bash
+Authorization: Bearer <your-token>
+```
+
+
+## Endpoints
+
+Table here
+
+
+### 1. Assets
+
+
+
+
+
 ## Methods
+
+Uploading an asset
+POST /api/assets/upload
+
 
 ### POST /assets
 **Description**
