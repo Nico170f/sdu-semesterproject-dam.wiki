@@ -21,16 +21,35 @@ Authorization: Bearer <your-token>
 
 | Method        | Endpoint         | Description   |
 | ------------- |------------------| -----------   |
-| POST          | /assets          | Adds bla      |
-| Empty         | Empty            | Empty         |
+| POST          | /assets          | Adds a new asset      |
+| DELETE        | /assets          | Deletes an asset and it's members|
+| GET           | /assets/{ID}     | Gets an asset group by it's id|
+| GET           | /assets/{ID}/{ID}     | Gets an asset member by it's ID and the ID of the asset group group |
 
 ---
 
 ### 1. Assets
 Upload an Asset
+
+#### Request
 ```bash
 POST /api/assets/upload
 ```
+```bash
+Request headers:
+Authorization: Bearer <token>
+Content-Type: multipart/form-data
+```
+
+
+#### Response
+```json
+{
+    "Option1": "",
+    "Option2": ""
+}
+```
+
 
 ### POST /assets
 **Description**
