@@ -4,7 +4,7 @@
 This wiki serves as a comprehensive guide for understanding, installing, and using the project. Here, you'll find detailed documentation on how to get started, configure the system, and troubleshoot common issues.
 
 ## Overview
-This project is designed to [brief description of the project's purpose]. It provides an API that allows users to [describe main features or functionality].
+This project is designed to act as a **Digital Asset Management (DAM) system** for a shop system. It provides functionality to create, read, update, and delete digital assets that are stored in the database.
 
 ## Available Documentation
 Use the links below to navigate through the documentation:
