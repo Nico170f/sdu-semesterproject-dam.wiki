@@ -3,10 +3,10 @@
 ## Prerequisites
 Before installing the API, ensure you have the following dependencies installed:
 
-- **Operating System:** (e.g., Windows, macOS, Linux)
-- **.NET SDK:** 9.*
+- **Operating System:** Windows, macOS, Linux
+- **.NET SDK:** .NET 9
 - **Database:** PostgreSQL server running locally
-- **Other dependencies:** *Will be added later*
+- **Other dependencies:** *XXXXXX*
 
 ## Installation Steps
 
