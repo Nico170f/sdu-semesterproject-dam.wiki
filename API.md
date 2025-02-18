@@ -21,12 +21,12 @@ Authorization: Bearer <your-token>
 
 Table here
 
-| Method        | Endpoint           | Description |
-| ------------- |:-------------:| -----:|
-| Post      | /assets | Adds bla bla bla |
-| Empty      | Empty      |   Empty |
+| Method        | Endpoint         | Description   |
+| ------------- |------------------| -----------   |
+| POST          | /assets          | Adds bla      |
+| Empty         | Empty            |   Empty       |
 
-
+---
 
 ### 1. Assets
 
