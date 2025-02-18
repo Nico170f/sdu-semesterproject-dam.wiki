@@ -1,5 +1,5 @@
 - [Home](Home)
 - [Installation](Installation)
-- [API Interface](API-Interface)
+- [API](API)
 - [Configuration](Configuration)
 - [Troubleshooting](Troubleshooting)
