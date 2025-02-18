@@ -19,26 +19,18 @@ Authorization: Bearer <your-token>
 
 ## Endpoints
 
-Table here
-
 | Method        | Endpoint         | Description   |
 | ------------- |------------------| -----------   |
 | POST          | /assets          | Adds bla      |
-| Empty         | Empty            |   Empty       |
+| Empty         | Empty            | Empty         |
 
 ---
 
 ### 1. Assets
-
-
-
-
-
-## Methods
-
-Uploading an asset
+Upload an Asset
+```bash
 POST /api/assets/upload
-
+```
 
 ### POST /assets
 **Description**
