@@ -1,1 +1,3 @@
-Welcome to the sdu-semesterproject-dam wiki!
+[API Interface](API-Interface)
+[Configuration Guide](Configuration)
+[Troubleshooting](Troubleshooting)
