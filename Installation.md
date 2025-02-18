@@ -15,3 +15,5 @@ Before installing the API, ensure you have the following dependencies installed:
 git clone https://github.com/Nico170f/sdu-semesterproject-dam
 cd sdu-semesterproject-dam
 ```
+
+### 2. Set up PostgreSQL
