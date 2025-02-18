@@ -25,7 +25,8 @@ Authorization: Bearer <your-token>
 | DELETE        | /assets          | Deletes an asset and it's members|
 | GET           | /assets/{ID}     | Gets an asset group by it's id|
 | GET           | /assets/{ID}/{ID}     | Gets an asset member by it's ID and the ID of the asset group group |
-
+| PUT           | /assets/{ID}/{ID}     | Updates an asset member by it's ID and the ID of the new asset |
+ 
 ---
 
 ### 1. Assets
