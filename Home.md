@@ -9,7 +9,7 @@ This project is designed to act as a **Digital Asset Management (DAM) system** f
 ## Available Documentation
 Use the links below to navigate through the documentation:
 - [Installation Guide](Installation) - Learn how to set up and install the project.
-- [API Interface](API-Interface) - Explore the API endpoints and their usage.
+- [API](API) - Explore the API endpoints and their usage.
 - [Configuration](Configuration) - Find out how to configure the project for your needs.
 - [Troubleshooting](Troubleshooting) - Common issues and solutions.
 
