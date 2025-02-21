@@ -11,7 +11,7 @@ http://localhost:XXXX/api/v1
 ```
 
 # Authentication
-The API uses JWT authentication. Include the token in the Authorization header:
+All API requests must include the shared secret in the `Authorization` header. Format your request as follows:
 ```bash
 Authorization: Bearer <your-token>
 ```
