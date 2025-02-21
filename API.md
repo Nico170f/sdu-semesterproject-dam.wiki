@@ -22,12 +22,12 @@ Authorization: Bearer <your-token>
 | Method        | Endpoint         | Parameters   | Description   |
 | ------------- |------------------| -----------   | -----------   |
 | GET           | /assets/{ProductID}    | None | Gets the images associated with the product ID.    |
-| GET           | /image/{ImageID}       | Width, Height | Gets an image by ID. If the supplied ID is the product ID, the product icon will be returned. |
+| GET           | /image/{ID}       | Width, Height | Gets an image by ID. If the supplied ID is the product ID, the product icon will be returned. |
  
 ---
 
 ### 1. Assets
-Get an asset group
+Get images associated with product ID
 
 #### Request
 ```bash
@@ -61,11 +61,11 @@ Content-Length: 256
 
 
 ### 2. Images
-Get an image
+Get an image from either the product or image ID
 
 #### Request
 ```bash
-GET /image/{ImageUUID}
+GET /image/{ID}
 
 Headers:
 Authorization: Bearer <token>
@@ -84,7 +84,7 @@ Cache-Control: no-cache
 
 
 ```
-iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAYAAAD6+...
+iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAYAAAD6+... (The image)
 ```
 
 
