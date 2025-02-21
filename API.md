@@ -7,7 +7,7 @@ This API provides endpoints for managing digital assets, allowing users to uploa
 # Base URL
 *This depends on where the backend is hosted, edit it accordingly.*
 ```bash
-http://localhost:XXXX/api/v1
+http://<Host>:<Port>/api/v1
 ```
 
 # Authentication
