@@ -19,11 +19,10 @@ Authorization: Bearer <your-token>
 
 ## Endpoints
 
-| Method        | Endpoint         | Description   |
-| ------------- |------------------| -----------   |
-| GET           | /assets/{ID}     | Gets an asset group by it's id    |
-| GET           | /image/{ImageUUID}     | Gets the image with the provided UUID |
-
+| Method        | Endpoint         | Parameters   | Description   |
+| ------------- |------------------| -----------   | -----------   |
+| GET           | /assets/{ProductID}    | None | Gets the images associated with the product ID.    |
+| GET           | /image/{ImageID}       | Width, Height | Gets an image by ID. If the supplied ID is the product ID, the product icon will be returned. |
  
 ---
 
@@ -51,7 +50,6 @@ Content-Length: 256
 #### Body
 ```json
 {
-    "icon": "6b4ecc35-f687-4484-a0e5-368206b584d3",
     "images": [
         "1a341236-871d-4774-8016-ca5c837586f6",
         "28ea7ca0-e518-49ca-b5f8-f0ff2a661e73",
