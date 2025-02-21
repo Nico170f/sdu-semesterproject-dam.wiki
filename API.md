@@ -21,66 +21,75 @@ Authorization: Bearer <your-token>
 
 | Method        | Endpoint         | Description   |
 | ------------- |------------------| -----------   |
-| POST          | /assets          | Adds a new asset      |
-| DELETE        | /assets          | Deletes an asset and it's members|
-| GET           | /assets/{ID}     | Gets an asset group by it's id|
-| GET           | /assets/{ID}/{ID}     | Gets an asset member by it's ID and the ID of the asset group group |
-| PUT           | /assets/{ID}/{ID}     | Updates an asset member by it's ID and the ID of the new asset |
+| GET           | /assets/{ID}     | Gets an asset group by it's id    |
+| GET           | /image/{ImageUUID}     | Gets the image with the provided UUID |
+
  
 ---
 
 ### 1. Assets
-Upload an Asset
+Get an asset group
 
 #### Request
 ```bash
-POST /api/assets/upload
-```
-```bash
-Request headers:
+GET /assets/{ProductId}
+
+Headers:
 Authorization: Bearer <token>
-Content-Type: multipart/form-data
 ```
 
+#### Example Response
 
-#### Response
+#### Headers
+```http
+HTTP/1.1 200 OK
+Content-Type: application/json
+Cache-Control: no-cache
+Content-Length: 256
+```
+
+#### Body
 ```json
 {
-    "Option1": "",
-    "Option2": ""
+    "icon": "6b4ecc35-f687-4484-a0e5-368206b584d3",
+    "images": [
+        "1a341236-871d-4774-8016-ca5c837586f6",
+        "28ea7ca0-e518-49ca-b5f8-f0ff2a661e73",
+        "db9654f1-c5b4-49f4-a8cc-e76a50f27f89"
+    ]
 }
 ```
 
 
-### POST /assets
-**Description**
-Uploading an asset
 
-### GET /assets{id}
-**Parameters**
-String id
+### 2. Images
+Get an image
 
-**Description**
-Getting an asset from a unique product ID
+#### Request
+```bash
+GET /image/{ImageUUID}
 
-### GET /assets{tag}
-**Parameters**
-String tag
+Headers:
+Authorization: Bearer <token>
+```
 
-**Description**
-Getting a single or multiple assets from a product tag
 
-### PUT /assets{id}
-**Parameters**
-String id
+### Example Response
+#### Headers
+```http
+HTTP/1.1 200 OK
+Content-Type: image/png
+Content-Length: 204857
+Cache-Control: no-cache
+```
 
-**Description**
-Updating an asset from a unique product ID.
 
-### DELETE /assets{id}
-**Parameters**
-String id
 
-**Description**
-Deleting a single asset from a unique product ID.
+```
+iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAYAAAD6+...
+```
 
+
+
+
+/{ID}?type=logo
