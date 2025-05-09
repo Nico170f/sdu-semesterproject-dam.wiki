@@ -30,6 +30,7 @@ Authorization: Bearer <your-token>
 
  
 ### Internal endpoints
+#### /assets
 | Method        | Endpoint         | Parameters   | Description   |
 | ------------- |------------------| -----------   | -----------   |
 | POST          | /assets    | None | Upload a new asset    |
@@ -42,9 +43,17 @@ Authorization: Bearer <your-token>
 | POST          | /assets/{assetId}/tags/{tagId} | None | Adds a tag by it's ID to an image |
 | DELETE        | /assets/{assetId}/tags/{tagId} | None | Removes a tag from an image |
 | GET           | /assets/search    | Size, Page, Search Text (Optional) | Gets a paginated list of image IDs filtered by search query |
+
+#### /tags
+| Method        | Endpoint         | Parameters   | Description   |
+| ------------- |------------------| -----------   | -----------   |
 | GET           | /tags    | None | Get all available tags |
 | POST          | /tags    | None | Creates a new tag |
 | DELETE        | /tags/{tagId}    | None | Deletes a tag |
+
+#### /products
+| Method        | Endpoint         | Parameters   | Description   |
+| ------------- |------------------| -----------   | -----------   |
 | GET           | /products    | None | Get all products |
 | POST          | /products/add    | None | Adds a new product |
 | GET           | /products/{productId}    | None | Get a product by it's ID |
