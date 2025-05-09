@@ -10,8 +10,8 @@ This API provides endpoints for managing digital assets, allowing users to uploa
 http://<Host>:<Port>/api/v1
 ```
 
-# Authentication
-All API requests must include the shared secret in the `Authorization` header. Format your request as follows:
+# ~~Authentication~~
+~~All API requests must include the shared secret in the `Authorization` header. Format your request as follows:~~
 ```bash
 Authorization: Bearer <your-token>
 ```
@@ -19,11 +19,23 @@ Authorization: Bearer <your-token>
 
 ## Endpoints
 
+### Public endpoints
+| Method        | Endpoint         | Parameters   | Description   |
+| ------------- |------------------| -----------   | -----------   |
+| POST           | /assets    | None | Upload a new asset    |
+| POST           | /assets    | None | Upload a new asset    |
+| POST           | /assets    | None | Upload a new asset    |
+| POST           | /assets    | None | Upload a new asset    |
+| GET           | /image/{ID}       | Width, Height | Gets an image by ID. If the supplied ID is the product ID, the product icon will be returned. |
+ 
+### Internal endpoints
 | Method        | Endpoint         | Parameters   | Description   |
 | ------------- |------------------| -----------   | -----------   |
 | GET           | /assets/{ProductID}    | None | Gets the images associated with the product ID.    |
-| GET           | /image/{ID}       | Width, Height | Gets an image by ID. If the supplied ID is the product ID, the product icon will be returned. |
- 
+
+
+
+
 ---
 
 ### 1. Assets
