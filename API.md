@@ -22,19 +22,36 @@ Authorization: Bearer <your-token>
 ### Public endpoints
 | Method        | Endpoint         | Parameters   | Description   |
 | ------------- |------------------| -----------   | -----------   |
-| POST           | /assets    | None | Upload a new asset    |
-| POST           | /assets    | None | Upload a new asset    |
-| POST           | /assets    | None | Upload a new asset    |
-| POST           | /assets    | None | Upload a new asset    |
-| GET           | /image/{ID}       | Width, Height | Gets an image by ID. If the supplied ID is the product ID, the product icon will be returned. |
+| GET           | /assets/{assetId}    | None | Retrieves an asset by its UUID |
+| GET           | /products/{productId}/{priority}    | None | Get a product asset by it's priority |
+| GET           | /products/{productId}/count    | None | Get the total number of assets for a product |
+| GET           | /products/{productId}/assets    | None | List all asset IDs associated with a specific product |
+
+
  
 ### Internal endpoints
 | Method        | Endpoint         | Parameters   | Description   |
 | ------------- |------------------| -----------   | -----------   |
-| GET           | /assets/{ProductID}    | None | Gets the images associated with the product ID.    |
-
-
-
+| POST          | /assets    | None | Upload a new asset    |
+| GET           | /assets    | Size (Optional), Page (Optional) | Get all assets (optionally with pagination and search filters) |
+| PUT           | /assets/{assetId}    | None | Fully update an asset by ID |
+| PATCH         | /assets/{assetId}    | None | Patches an asset by it's ID |
+| DELETE        | /assets/{assetId}    | None | Deletes an asset by it's ID |
+| GET           | /assets/{assetId}/tags| None | Gets all tags associated with an image |
+| GET           | /assets/{assetId}/tags/gallery | None | Gets all tags that are not already associated with an asset |
+| POST          | /assets/{assetId}/tags/{tagId} | None | Adds a tag by it's ID to an image |
+| DELETE        | /assets/{assetId}/tags/{tagId} | None | Removes a tag from an image |
+| GET           | /assets/search    | Size, Page, Search Text (Optional) | Gets a paginated list of image IDs filtered by search query |
+| GET           | /tags    | None | Get all available tags |
+| POST          | /tags    | None | Creates a new tag |
+| DELETE        | /tags/{tagId}    | None | Deletes a tag |
+| GET           | /products    | None | Get all products |
+| POST          | /products/add    | None | Adds a new product |
+| GET           | /products/{productId}    | None | Get a product by it's ID |
+| GET           | /products/{productId}/gallery    | None | Gets all images that are not associated with a specific product. |
+| POST          | /products/{productId}/assets    | None | Associate an existing asset with a product |
+| DELETE        | /products/{productId}/assets/{assetId} | None | Remove an asset from a product |
+| PATCH         | /products/{productId}/assets/{assetId} | None | Update relationship metadata (like priority) between product and asset |
 
 ---
 
