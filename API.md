@@ -57,7 +57,7 @@ Authorization: Bearer <your-token>
 | GET           | /products    | None | Get all products |
 | POST          | /products/add    | None | Adds a new product |
 | GET           | /products/{productId}    | None | Get a product by it's ID |
-| GET           | /products/{productId}/gallery    | None | Gets all images that are not associated with a specific product. |
+| GET           | /products/{productId}/assets/gallery    | None | Gets all images that are not associated with a specific product. |
 | POST          | /products/{productId}/assets    | None | Associate an existing asset with a product |
 | DELETE        | /products/{productId}/assets/{assetId} | None | Remove an asset from a product |
 | PATCH         | /products/{productId}/assets/{assetId} | None | Update relationship metadata (like priority) between product and asset |
