@@ -23,6 +23,7 @@ Authorization: Bearer <your-token>
 | Method        | Endpoint         | Parameters   | Description   |
 | ------------- |------------------| -----------   | -----------   |
 | GET           | /assets/{assetId}    | None | Retrieves an asset by its UUID |
+| GET           | /assets/{assetId} | int width, int height | Gets a resized asset with padding based on width and height |
 | GET           | /products/{productId}/{priority}    | None | Get a product asset by it's priority |
 | GET           | /products/{productId}/count    | None | Get the total number of assets for a product |
 | GET           | /products/{productId}/assets    | None | List all asset IDs associated with a specific product |
